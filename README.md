@@ -14,8 +14,8 @@ AI Engineer at **ENB Mobile Care**: a six-model vision pipeline (detection, clas
 
 - **[LeafSentry AI](https://github.com/sadisad/leafsentry-ai)** — bean-leaf triage that abstains instead of guessing. Apache-2.0, [live API](https://leafsentry.syd.my.id), [try it from my portfolio](https://www.zulfikarirsyad.my.id/demo), [evaluation report](https://github.com/sadisad/leafsentry-ai/blob/main/docs/evaluation/README.md).
 - **SIMBK** — school counseling-records platform for a state senior high school: role-isolated dashboards, six-phase case handling, an audit journal with 12-month retention, and rehearsed offsite restores. Private repo to protect student records; [case study](https://www.zulfikarirsyad.my.id/projects/simbk) and the [hardening post](https://www.zulfikarirsyad.my.id/blog/simbk-hardening-audit) are public.
-- **[deteksi-matajuling](https://github.com/sadisad/deteksi-matajuling)** — two-stage eye-screening prototype that abstains instead of guessing, with the rest of its limits written down.
-- **[KenalinIkan](https://kenalinikan.id)** — Indonesian fish encyclopedia for markets and kitchens: 50 species with regional-name search, 50 recipes, a 21-province season map, and a yield/cost calculator for HoReCa. Next.js, PostgreSQL, PWA, read-only JSON API; pre-1.0 and adding species.
+- **[deteksi-matajuling](https://github.com/sadisad/deteksi-matajuling)** — educational two-stage YOLO eye-screening prototype with explicit inconclusive abstention, SHA-256 checkpoint verification, 62 unit tests, CI, and CodeQL.
+- **[KenalinIkan](https://kenalinikan.id)** — Indonesian fish encyclopedia for markets and kitchens: 130 species with regional-name search, 60 regional recipes, a 21-province season map, and a yield/cost calculator for HoReCa. Next.js, PostgreSQL, PWA, read-only JSON API; pre-1.0 and adding species.
 - **[Axiom Alpha](https://axiom-alpha.com)** — investment analysis platform on Django, deployed and maintained on one VPS.
 - **[zulfikarirsyad.my.id](https://www.zulfikarirsyad.my.id)** — this site, Next.js with MDX.
 
