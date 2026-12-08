@@ -26,6 +26,7 @@ AI Engineer at **ENB Mobile Care**: a six-model vision pipeline (detection, clas
 
 ## Writing
 
+- [Baking a Mahalanobis OOD Gate Into an ONNX Graph for Multi-Crop Leaf Triage](https://www.zulfikarirsyad.my.id/blog/in-graph-mahalanobis-ood-onnx) — why temperature-scaled softmax alone failed cross-crop abstention for paddy rice, and how an in-graph Ledoit-Wolf Mahalanobis gate reached 96.88% OOD rejection at 33.6 ms CPU P95.
 - [Evaluating Two Live LLMs with CiteGate: What a Deterministic Verifier Actually Caught](https://www.zulfikarirsyad.my.id/blog/evaluating-live-llms-with-citegate) — dissecting a lexical verifier edge case (`num-04`), a real citation-boundary misattribution (`hop-02`), and a 3.6x P95 latency gap between DeepSeek and GLM.
 - [When /health/ready Lies by Omission: Fixing Cold Starts in LeafSentry](https://www.zulfikarirsyad.my.id/blog/startup-preload-readiness-contract) — how lazy weight loading left `/health/ready` returning 503 after restarts, and how opt-in startup preloading closed the gap without breaking tests.
 - [A Model That Would Rather Abstain Than Guess](https://www.zulfikarirsyad.my.id/blog/model-that-abstains) — why LeafSentry gates inputs, exposes calibrated uncertainty, and returns an explicit "abstained" instead of a confident guess.
