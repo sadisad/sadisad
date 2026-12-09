@@ -4,7 +4,7 @@
 
 **AI engineer in Jakarta.** I build computer-vision and LLM systems that run in production, and I spend about as much time on their failure modes as on the models.
 
-[Portfolio](https://www.zulfikarirsyad.my.id) · [LinkedIn](https://www.linkedin.com/in/irsyadzulfikar) · [Email](mailto:zulfikarirsyad@gmail.com)
+[Portfolio](https://www.zulfikarirsyad.my.id) · [1-Page CV (PDF)](https://www.zulfikarirsyad.my.id/IrsyadZulfikar-Resume.pdf) · [PyPI](https://pypi.org/project/citegate-eval/) · [LinkedIn](https://www.linkedin.com/in/irsyadzulfikar) · [Email](mailto:zulfikarirsyad@gmail.com)
 
 ### Now
 
@@ -12,13 +12,13 @@ AI Engineer at **ENB Mobile Care**: a six-model vision pipeline (detection, clas
 
 ### Active projects
 
-- **[LeafSentry AI](https://github.com/sadisad/leafsentry-ai)** — multi-crop leaf triage that abstains instead of guessing (common bean ViT + calibrated rice/paddy MobileNetV3-Large ONNX with an in-graph Mahalanobis OOD gate: 98.11% selective acc. on 999 held-out paddy images, 96.88% cross-crop OOD rejection, 33.6 ms CPU P95), controlled startup preloading (`LEAFSENTRY_PRELOAD_MODEL=1`), and Indonesian family-farm crop suitability screening (`/v1/suitability` with TTL-cached Open-Meteo elevation & 14-day rainfall lookup). Apache-2.0, [live workbench](https://leafsentry.syd.my.id), [try it from my portfolio](https://www.zulfikarirsyad.my.id/demo), [ADR-0001 gate report](https://github.com/sadisad/leafsentry-ai/blob/main/docs/evaluation/paddy-v1-gate-report.json).
-- **[CiteGate](https://github.com/sadisad/citegate)** — deterministic RAG & LLM evaluation harness in Python: verifies inline citation faithfulness, numeric fidelity, selective abstention on unanswerable and prompt-injection queries, and fail-closed CI release gates across offline baselines and live OpenAI-compatible LLMs. Apache-2.0, [case study](https://www.zulfikarirsyad.my.id/projects/citegate), [v0.2.0 release](https://github.com/sadisad/citegate/releases/tag/v0.2.0), [dual-dataset LLM eval](https://github.com/sadisad/citegate/blob/main/reports/llm_eval_v0.2.0_2026-12-08.json).
+- **[LeafSentry AI](https://github.com/sadisad/leafsentry-ai)** — multi-crop leaf triage that abstains instead of guessing (common bean ViT + calibrated rice/paddy MobileNetV3-Large ONNX with an in-graph Mahalanobis OOD gate: Paddy v2 live at `f7b354b5` hits 97.13% selective acc. on 999 held-out Tamil Nadu images at 15.65 ms CPU P95, cuts cross-country Bangladesh errors by 66% to 92.86% selective acc., and rejects 100% of Makerere bean & tropical chili OOD samples), startup preloading (`LEAFSENTRY_PRELOAD_MODEL=1`), automated drift monitoring, and Indonesian crop suitability screening (`/v1/suitability` + Open-Meteo). Apache-2.0, [live workbench](https://leafsentry.syd.my.id), [interactive evaluation](https://www.zulfikarirsyad.my.id/evaluation), [Paddy v2 domain-generalization report](https://github.com/sadisad/leafsentry-ai/blob/main/docs/evaluation/paddy-v2-domain-generalization.md).
+- **[CiteGate](https://github.com/sadisad/citegate)** — deterministic RAG & LLM evaluation harness published on [PyPI](https://pypi.org/project/citegate-eval/) (`pip install citegate-eval`) and as a composite GitHub Action (`uses: sadisad/citegate@v0.5.2`): verifies inline citation faithfulness, bilingual EN/ID numeric & SI-unit fidelity, clause-aware negation flips, selective abstention on unanswerable/prompt-injection queries, offline JSONL trace replay (`--trace`), and fail-closed PR Markdown CI release gates with zero LLM-as-a-judge calls. Apache-2.0, [live browser sandbox](https://www.zulfikarirsyad.my.id/projects/citegate#sandbox), [v0.5.2 release](https://github.com/sadisad/citegate/releases/tag/v0.5.2), [v0.5.1 live LLM replay report](https://github.com/sadisad/citegate/blob/main/reports/llm_eval_v0.5.1_2026-12-09.json).
 - **SIMBK** — school counseling-records platform for a state senior high school: role-isolated dashboards, six-phase case handling, an audit journal with 12-month retention, and rehearsed offsite restores. Private repo to protect student records; [case study](https://www.zulfikarirsyad.my.id/projects/simbk) and the [hardening post](https://www.zulfikarirsyad.my.id/blog/simbk-hardening-audit) are public.
 - **[deteksi-matajuling](https://github.com/sadisad/deteksi-matajuling)** — educational two-stage YOLO eye-screening prototype with explicit inconclusive abstention, SHA-256 checkpoint verification, 62 unit tests, CI, and CodeQL.
-- **[KenalinIkan](https://kenalinikan.id)** — Indonesian fish encyclopedia for markets and kitchens: 130 species with regional-name search, 60 regional recipes, a 21-province season map, and a yield/cost calculator for HoReCa. Next.js, PostgreSQL, PWA, read-only JSON API; pre-1.0 and adding species.
-- **[Axiom Alpha](https://axiom-alpha.com)** — investment analysis platform on Django, deployed and maintained on one VPS.
-- **[zulfikarirsyad.my.id](https://www.zulfikarirsyad.my.id)** — this site, Next.js with MDX.
+- **[KenalinIkan](https://kenalinikan.id)** — Indonesian fish encyclopedia for markets and kitchens: 130 species with regional-name search, 60 regional recipes, a 21-province season map, and a yield/cost calculator for HoReCa. Next.js, PostgreSQL, PWA.
+- **[Axiom Alpha](https://axiom-alpha.com)** — US & IDX equity-analysis platform (Django, TypeScript, PostgreSQL) operated end-to-end on Linux VPS with immutable releases and anti-duplicate daily market data guards.
+- **[zulfikarirsyad.my.id](https://www.zulfikarirsyad.my.id)** — portfolio, live demos, and grounded `/ask` evidence explorer built with Next.js and MDX.
 
 <br clear="right"/>
 
@@ -26,6 +26,8 @@ AI Engineer at **ENB Mobile Care**: a six-model vision pipeline (detection, clas
 
 ## Writing
 
+- [Deterministic Negation & Bilingual Numeric Guards in CiteGate](https://www.zulfikarirsyad.my.id/blog/deterministic-negation-and-bilingual-numeric-guards-citegate) — catching EN/ID number-format drift (`1.500` vs `1,500`, attached SI units) and clause-level polarity flips in RAG CI gates with zero LLM-as-a-judge calls.
+- [Diagnosing Cross-Country Domain Shift in Paddy Disease Triage](https://www.zulfikarirsyad.my.id/blog/diagnosing-cross-country-domain-shift-paddy-v2) — how a 210-image external Bangladesh/chili audit exposed domain shift in Paddy v1 and drove a zero-leakage v2 upgrade cutting accepted cross-country errors by 66%.
 - [Baking a Mahalanobis OOD Gate Into an ONNX Graph for Multi-Crop Leaf Triage](https://www.zulfikarirsyad.my.id/blog/in-graph-mahalanobis-ood-onnx) — why temperature-scaled softmax alone failed cross-crop abstention for paddy rice, and how an in-graph Ledoit-Wolf Mahalanobis gate reached 96.88% OOD rejection at 33.6 ms CPU P95.
 - [Evaluating Two Live LLMs with CiteGate: What a Deterministic Verifier Actually Caught](https://www.zulfikarirsyad.my.id/blog/evaluating-live-llms-with-citegate) — dissecting a lexical verifier edge case (`num-04`), a real citation-boundary misattribution (`hop-02`), and a 3.6x P95 latency gap between DeepSeek and GLM.
 - [When /health/ready Lies by Omission: Fixing Cold Starts in LeafSentry](https://www.zulfikarirsyad.my.id/blog/startup-preload-readiness-contract) — how lazy weight loading left `/health/ready` returning 503 after restarts, and how opt-in startup preloading closed the gap without breaking tests.
