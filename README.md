@@ -26,8 +26,8 @@ AI engineer in Jakarta. Currently at ENB Mobile Care working on a six-model comp
 
 More at [zulfikarirsyad.my.id/blog](https://www.zulfikarirsyad.my.id/blog).
 
-## Stack & background
+## Under the hood
 
-Python, TypeScript, PyTorch, ONNX, OpenCV, FastAPI, Django, Next.js, PostgreSQL, Docker, Kubernetes, GCP, GitHub Actions.
+`python` · `typescript` · `pytorch` · `onnx` · `opencv` · `fastapi` · `django` · `next.js` · `postgres` · `docker` · `k8s` · `gcp`
 
-Previously AI Engineer at Lawencon International (2024) and Junior AI Engineer at Indonesia AI (2023-2024). B.Sc. Computer Software Engineering, Telkom University (2023).
+Self-hosted, mostly offline from the noise. Read the commits; the PDF above is for HR.
