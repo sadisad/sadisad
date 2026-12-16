@@ -12,12 +12,12 @@ AI Engineer at **ENB Mobile Care**: a six-model vision pipeline (detection, clas
 
 ### Active projects
 
-- **[LeafSentry AI](https://github.com/sadisad/leafsentry-ai)** — multi-crop leaf triage that abstains instead of guessing (common bean ViT + calibrated rice/paddy MobileNetV3-Large ONNX with an in-graph Mahalanobis OOD gate: Paddy v2 live at `f7b354b5` hits 97.13% selective acc. on 999 held-out Tamil Nadu images at 15.65 ms CPU P95, cuts cross-country Bangladesh errors by 66% to 92.86% selective acc., and rejects 100% of Makerere bean & tropical chili OOD samples), startup preloading (`LEAFSENTRY_PRELOAD_MODEL=1`), automated drift monitoring, and Indonesian crop suitability screening (`/v1/suitability` + Open-Meteo). Apache-2.0, [live workbench](https://leafsentry.syd.my.id), [interactive evaluation](https://www.zulfikarirsyad.my.id/evaluation), [Paddy v2 domain-generalization report](https://github.com/sadisad/leafsentry-ai/blob/main/docs/evaluation/paddy-v2-domain-generalization.md).
-- **[CiteGate](https://github.com/sadisad/citegate)** — deterministic RAG & LLM evaluation harness published on [PyPI](https://pypi.org/project/citegate-eval/) (`pip install citegate-eval`) and as a composite GitHub Action (`uses: sadisad/citegate@v0.5.2`): verifies inline citation faithfulness, bilingual EN/ID numeric & SI-unit fidelity, clause-aware negation flips, selective abstention on unanswerable/prompt-injection queries, offline JSONL trace replay (`--trace`), and fail-closed PR Markdown CI release gates with zero LLM-as-a-judge calls. Apache-2.0, [live browser sandbox](https://www.zulfikarirsyad.my.id/projects/citegate#sandbox), [v0.5.2 release](https://github.com/sadisad/citegate/releases/tag/v0.5.2), [v0.5.1 live LLM replay report](https://github.com/sadisad/citegate/blob/main/reports/llm_eval_v0.5.1_2026-12-09.json).
+- **[LeafSentry AI](https://github.com/sadisad/leafsentry-ai)** — multi-crop leaf triage that abstains instead of guessing, combining a pinned common-bean ViT, a calibrated paddy MobileNetV3-Large ONNX with an in-graph Mahalanobis OOD gate, startup preloading (`LEAFSENTRY_PRELOAD_MODEL=1`), drift checks, and Indonesian crop suitability (`/v1/suitability` + Open-Meteo). Model-level screening evidence (not Indonesian field-validated diagnosis): live Paddy v2 (`f7b354b5`) reaches 97.13% selective accuracy on 999 held-out Tamil Nadu images (15.65 ms CPU P95), cuts cross-country Bangladesh errors by 66% to 92.86% selective accuracy, and rejects 100% of Makerere bean and tropical chili OOD samples. Apache-2.0, [live workbench](https://leafsentry.syd.my.id), [interactive evaluation](https://www.zulfikarirsyad.my.id/evaluation), [Paddy v2 report](https://github.com/sadisad/leafsentry-ai/blob/main/docs/evaluation/paddy-v2-domain-generalization.md).
+- **[CiteGate](https://github.com/sadisad/citegate)** — deterministic RAG & LLM evaluation harness published on [PyPI](https://pypi.org/project/citegate-eval/) (`pip install citegate-eval`) and as a composite GitHub Action (`uses: sadisad/citegate@v0.5.3`). Verifies inline citation faithfulness, bilingual EN/ID numeric and SI-unit fidelity, clause-aware negation flips, selective abstention on unanswerable or prompt-injection queries, offline JSONL trace replay (`--trace`), and fail-closed PR release gates with zero LLM-as-a-judge calls. Apache-2.0, [live browser sandbox](https://www.zulfikarirsyad.my.id/projects/citegate#sandbox), [v0.5.3 release](https://github.com/sadisad/citegate/releases/tag/v0.5.3), [live LLM replay report](https://github.com/sadisad/citegate/blob/main/reports/llm_eval_v0.5.1_2026-12-09.json).
 - **SIMBK** — school counseling-records platform for a state senior high school: role-isolated dashboards, six-phase case handling, an audit journal with 12-month retention, and rehearsed offsite restores. Private repo to protect student records; [case study](https://www.zulfikarirsyad.my.id/projects/simbk) and the [hardening post](https://www.zulfikarirsyad.my.id/blog/simbk-hardening-audit) are public.
 - **[deteksi-matajuling](https://github.com/sadisad/deteksi-matajuling)** — educational two-stage YOLO eye-screening prototype with explicit inconclusive abstention, SHA-256 checkpoint verification, 62 unit tests, CI, and CodeQL.
-- **[KenalinIkan](https://kenalinikan.id)** — Indonesian fish encyclopedia for markets and kitchens: 130 species with regional-name search, 60 regional recipes, a 21-province season map, and a yield/cost calculator for HoReCa. Next.js, PostgreSQL, PWA.
-- **[Axiom Alpha](https://axiom-alpha.com)** — US & IDX equity-analysis platform (Django, TypeScript, PostgreSQL) operated end-to-end on Linux VPS with immutable releases and anti-duplicate daily market data guards.
+- **[KenalinIkan](https://kenalinikan.id)** — Indonesian fish encyclopedia for markets and kitchens: 130 species with regional-name search, 60 regional recipes, a 21-province season map, and a yield/cost calculator for HoReCa. Next.js, PostgreSQL, PWA; [case study](https://www.zulfikarirsyad.my.id/projects/kenalinikan).
+- **[Axiom Alpha](https://axiom-alpha.com)** — US & IDX equity-analysis platform (Django, TypeScript, PostgreSQL) operated end-to-end on Linux VPS with immutable releases and anti-duplicate daily market data guards; [case study](https://www.zulfikarirsyad.my.id/projects/axiom-alpha).
 - **[zulfikarirsyad.my.id](https://www.zulfikarirsyad.my.id)** — portfolio, live demos, and grounded `/ask` evidence explorer built with Next.js and MDX.
 
 <br clear="right"/>
@@ -40,11 +40,11 @@ AI Engineer at **ENB Mobile Care**: a six-model vision pipeline (detection, clas
 
 Anything I put in a README has to survive someone reading the code. That rule shapes how these projects are built:
 
-- **Measurements carry their own scope.** LeafSentry's 96.875% top-1 on 128 pinned upstream test images is labelled model-level evidence, not field performance, in the repo and here.
+- **Measurements carry their own scope.** LeafSentry's bean (96.875% top-1 on 128 pinned test images) and Paddy v2 (97.13% held-out / 92.86% cross-country selective accuracy) numbers are labelled model-level evidence, not Indonesian field validation, in the repo and here.
 - **A backup is not real until it has been restored.** Restore drills are scripted, run against a scratch target, and the last result is kept, local and offsite.
 - **Guards get tested.** If a deploy path skips its migration, or a mutation forgets its audit write, CI fails before the release does. A check nobody verifies is a comment.
 - **Defects go in the README.** [deteksi-matajuling](https://github.com/sadisad/deteksi-matajuling) used to turn "no boxes detected" into "normal, 100% confident". Its README now describes that defect, the abstention that replaced it, and what the decision layer still cannot tell you.
-- **Hosts are default-deny.** Firewall allowlist, TLS with modern ciphers only, password-protected Redis with per-user ACLs, and SSH off the public interface wherever the migration is finished.
+- **Hosts are default-deny.** Firewall allowlist, TLS 1.2/1.3 with modern ciphers, password-protected Redis with per-user ACLs, and SSH bound to Tailscale only (blocked on public interfaces).
 
 ## Stack
 
@@ -57,7 +57,7 @@ Anything I put in a README has to survive someone reading the code. That rule sh
       <img src="https://cdn.simpleicons.org/typescript/8b949e" width="44" alt="TypeScript"/><br/>TypeScript
     </td>
     <td align="center" width="108">
-      <img src="https://cdn.simpleicons.org/cplusplus/8b949e" width="44" alt="C++"/><br/>C++
+      <img src="https://cdn.simpleicons.org/onnx/8b949e" width="44" alt="ONNX"/><br/>ONNX
     </td>
     <td align="center" width="108">
       <img src="https://cdn.simpleicons.org/postgresql/8b949e" width="44" alt="PostgreSQL"/><br/>PostgreSQL
@@ -91,7 +91,7 @@ Anything I put in a README has to survive someone reading the code. That rule sh
   </tr>
 </table>
 
-Also in daily use: MLflow, DVC, Vertex AI, Grafana, VictoriaMetrics, MongoDB, Flask, Redis, nginx, Tailscale, UFW, fail2ban, CodeQL, Dependabot, Gitleaks.
+Also in daily use: Next.js, MLflow, DVC, Vertex AI, Grafana, VictoriaMetrics, MongoDB, Flask, Redis, nginx, Tailscale, UFW, fail2ban, CodeQL, Dependabot, Gitleaks.
 
 ## Experience
 
